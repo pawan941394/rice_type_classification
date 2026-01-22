@@ -93,11 +93,7 @@ jupyter notebook code.ipynb
 - Open `code.ipynb` in VS Code
 - Run all cells
 
-## 📈 Training Progress
 
-The model shows decreasing loss over 50 epochs:
-
-![Training Graph](training_graph.png)
 
 ## 💡 Key Learnings
 
